@@ -1,0 +1,31 @@
+# =====================================================
+# AI-MultiAgent-Demo Configuration File
+# =====================================================
+
+app:
+  name: "AI-MultiAgent-Demo"
+  debug: true
+  host: "127.0.0.1"
+  port: 5000
+  upload_folder: "static/uploads"
+
+# -----------------------------------------------------
+# Model Configuration
+# -----------------------------------------------------
+models:
+  vision_model: "mobilenet_v2"
+  nlp_pipeline: "sentiment-analysis"
+
+# -----------------------------------------------------
+# Speech and Audio Settings
+# -----------------------------------------------------
+speech:
+  language: "en-US"
+
+# -----------------------------------------------------
+# OpenAI API Configuration
+# -----------------------------------------------------
+openai:
+  model: "gpt-4o-mini"
+  temperature: 0.7
+  max_tokens: 300

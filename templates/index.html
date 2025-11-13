@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI MultiAgent Demo</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script src="/static/js/script.js"></script>
+</head>
+<body>
+  <h1>🤖 AI MultiAgent Demo</h1>
+  <p>A unified interface for testing AI models — Image, Text, Audio, and Chat.</p>
+
+  <div class="section">
+    <h2>🖼️ Image Classification</h2>
+    <form id="imageForm">
+      <input type="file" name="file" accept="image/*" required>
+      <button type="submit">Classify Image</button>
+    </form>
+    <p id="imageResult"></p>
+  </div>
+
+  <div class="section">
+    <h2>💬 Sentiment Analysis</h2>
+    <form id="sentimentForm">
+      <input type="text" name="text" placeholder="Type a sentence..." required>
+      <button type="submit">Analyze</button>
+    </form>
+    <p id="sentimentResult"></p>
+  </div>
+
+  <div class="section">
+    <h2>🗣️ Speech-to-Text</h2>
+    <form id="speechForm">
+      <input type="file" name="audio" accept="audio/*" required>
+      <button type="submit">Transcribe</button>
+    </form>
+    <p id="speechResult"></p>
+  </div>
+
+  <div class="section">
+    <h2>🔊 Text-to-Speech</h2>
+    <form id="ttsForm">
+      <input type="text" name="text" placeholder="Enter text to convert..." required>
+      <button type="submit">Speak</button>
+    </form>
+    <audio id="ttsAudio" controls></audio>
+  </div>
+
+  <div class="section">
+    <h2>💬 Chatbot</h2>
+    <form id="chatForm">
+      <input type="text" name="message" placeholder="Ask me anything..." required>
+      <button type="submit">Send</button>
+    </form>
+    <p id="chatReply"></p>
+  </div>
+
+  <footer>
+    <p>Built with ❤️ using Flask, PyTorch, Transformers, and OpenAI API.</p>
+  </footer>
+
+  <script src="/static/js/script.js"></script>
+</body>
+</html>

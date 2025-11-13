@@ -1,0 +1,8 @@
+Flask
+torch
+torchvision
+Pillow
+transformers
+speechrecognition
+gTTS
+python-dotenv
